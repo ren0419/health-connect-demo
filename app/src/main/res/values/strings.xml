@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">HealthConnect デモ</string>
+    <string name="main_subtitle">HealthConnect からヘルスデータを取得します</string>
+    <string name="btn_connect">HealthConnect へ接続</string>
+    <string name="health_connect_logo_desc">HealthConnect ロゴ</string>
+    <string name="health_data_title">ヘルスデータ</string>
+    <string name="label_steps">歩数（過去7日間）</string>
+    <string name="label_heart_rate">心拍数（最新）</string>
+    <string name="label_sleep">睡眠時間（最新）</string>
+    <string name="label_weight">体重（最新）</string>
+    <string name="unit_steps">歩</string>
+    <string name="unit_bpm">bpm</string>
+    <string name="unit_hours">時間</string>
+    <string name="unit_kg">kg</string>
+    <string name="error_not_available">HealthConnect が端末にインストールされていません</string>
+    <string name="error_permission_denied">HealthConnect のアクセス権限が拒否されました</string>
+    <string name="error_no_data">データが見つかりませんでした</string>
+    <string name="error_fetch_failed">データの取得に失敗しました: %1$s</string>
+</resources>
