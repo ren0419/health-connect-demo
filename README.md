@@ -2,6 +2,17 @@
 
 AndroidのHealth Connect APIを使ってヘルスデータを取得するデモアプリです。
 
+## デモ
+
+<details>
+<summary>Google_Pixel9a</summary>
+<p align="center">
+  <img width="250" height="500" alt="screen-20260624-150427-1782281053212" src="https://github.com/user-attachments/assets/ffe57189-304e-4841-9d73-9e9304c45465" />
+</p>
+
+</details>
+
+
 ## 画面構成
 
 | 画面 | クラス | 説明 |
